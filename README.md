@@ -9,6 +9,9 @@ NAS 오퍼월 Android용 SDK 및 예제 프로그램을 제공합니다.
 - [Unity SDK](https://github.com/mafin-global/nas-offerwall-unity)
 
 ## 📝 업데이트
+- `v2.0.9`
+  - 연락처 권한(READ_CONTACTS)을 사용하지 않도록 수정되었습니다.
+
 - `v2.0.8`
   - 특정 환경 지원을 위해 수정되었습니다. (일반적인 환경은 업데이트 불필요)
 

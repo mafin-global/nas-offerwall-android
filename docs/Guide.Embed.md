@@ -36,6 +36,9 @@
 - [🔗⠀다른 플렛폼 SDK](-다른-플렛폼-sdk)
 
 ## 📝 업데이트
+- `v2.0.9`
+  - 연락처 권한(READ_CONTACTS)을 사용하지 않도록 수정되었습니다.
+
 - `v2.0.8`
   - 특정 환경 지원을 위해 수정되었습니다. (일반적인 환경은 업데이트 불필요)
 
@@ -118,7 +121,7 @@ groovy
 dependencies {
     ...
     // 추가
-    implementation "kr.mafin:naswallkit:2.0.8"
+    implementation "kr.mafin:naswallkit:2.0.9"
 }
 ...
 ```
@@ -129,7 +132,7 @@ kotlin
 dependencies {
     ...
     // 추가
-    implementation("kr.mafin:naswallkit:2.0.8")
+    implementation("kr.mafin:naswallkit:2.0.9")
 }
 ...
 ```
